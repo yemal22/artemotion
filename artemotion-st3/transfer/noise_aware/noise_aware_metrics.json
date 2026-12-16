@@ -1,0 +1,213 @@
+{
+  "selected": "weak",
+  "qualified": false,
+  "train_oof": {
+    "control": {
+      "contrast": 0.4582995360506611,
+      "macro_bits": 0.7240696848259033,
+      "reversals": 4315,
+      "big_pairs": 21770,
+      "paintings": 1496
+    },
+    "weak": {
+      "contrast": 0.4580960416278481,
+      "macro_bits": 0.7244007345997368,
+      "reversals": 4303,
+      "big_pairs": 21770,
+      "paintings": 1496
+    },
+    "moderate": {
+      "contrast": 0.4580437411530731,
+      "macro_bits": 0.7244822088621037,
+      "reversals": 4306,
+      "big_pairs": 21770,
+      "paintings": 1496
+    },
+    "strong": {
+      "contrast": 0.4579479848256523,
+      "macro_bits": 0.7244979483744329,
+      "reversals": 4308,
+      "big_pairs": 21770,
+      "paintings": 1496
+    }
+  },
+  "folds": [
+    {
+      "control": {
+        "contrast": 0.44609518315893076,
+        "macro_bits": 0.712008091491435,
+        "reversals": 799,
+        "big_pairs": 4200,
+        "paintings": 298
+      },
+      "weak": {
+        "contrast": 0.4459677122462084,
+        "macro_bits": 0.7122982882019584,
+        "reversals": 799,
+        "big_pairs": 4200,
+        "paintings": 298
+      },
+      "moderate": {
+        "contrast": 0.44587402036687557,
+        "macro_bits": 0.7123819920381166,
+        "reversals": 800,
+        "big_pairs": 4200,
+        "paintings": 298
+      },
+      "strong": {
+        "contrast": 0.4459498898483212,
+        "macro_bits": 0.7123695052934985,
+        "reversals": 798,
+        "big_pairs": 4200,
+        "paintings": 298
+      }
+    },
+    {
+      "control": {
+        "contrast": 0.447610205279751,
+        "macro_bits": 0.7454466669232561,
+        "reversals": 1008,
+        "big_pairs": 4637,
+        "paintings": 302
+      },
+      "weak": {
+        "contrast": 0.44767910368284797,
+        "macro_bits": 0.7457777592532621,
+        "reversals": 1004,
+        "big_pairs": 4637,
+        "paintings": 302
+      },
+      "moderate": {
+        "contrast": 0.4476645662346741,
+        "macro_bits": 0.7458553793834489,
+        "reversals": 1005,
+        "big_pairs": 4637,
+        "paintings": 302
+      },
+      "strong": {
+        "contrast": 0.4474354150113722,
+        "macro_bits": 0.745850236111935,
+        "reversals": 1004,
+        "big_pairs": 4637,
+        "paintings": 302
+      }
+    },
+    {
+      "control": {
+        "contrast": 0.4446537169854918,
+        "macro_bits": 0.736766877087815,
+        "reversals": 890,
+        "big_pairs": 4327,
+        "paintings": 303
+      },
+      "weak": {
+        "contrast": 0.44431327165153967,
+        "macro_bits": 0.7370437662167332,
+        "reversals": 889,
+        "big_pairs": 4327,
+        "paintings": 303
+      },
+      "moderate": {
+        "contrast": 0.4442928497520966,
+        "macro_bits": 0.7371013464601429,
+        "reversals": 891,
+        "big_pairs": 4327,
+        "paintings": 303
+      },
+      "strong": {
+        "contrast": 0.44422873401095614,
+        "macro_bits": 0.7371093331890235,
+        "reversals": 891,
+        "big_pairs": 4327,
+        "paintings": 303
+      }
+    },
+    {
+      "control": {
+        "contrast": 0.4746233968128143,
+        "macro_bits": 0.6921323810628938,
+        "reversals": 810,
+        "big_pairs": 4329,
+        "paintings": 296
+      },
+      "weak": {
+        "contrast": 0.4743084284736075,
+        "macro_bits": 0.6923999730938726,
+        "reversals": 806,
+        "big_pairs": 4329,
+        "paintings": 296
+      },
+      "moderate": {
+        "contrast": 0.47424302740006236,
+        "macro_bits": 0.6924700225458602,
+        "reversals": 804,
+        "big_pairs": 4329,
+        "paintings": 296
+      },
+      "strong": {
+        "contrast": 0.4740471827039589,
+        "macro_bits": 0.6925132706952343,
+        "reversals": 806,
+        "big_pairs": 4329,
+        "paintings": 296
+      }
+    },
+    {
+      "control": {
+        "contrast": 0.4790668607836558,
+        "macro_bits": 0.7399968108926664,
+        "reversals": 808,
+        "big_pairs": 4277,
+        "paintings": 297
+      },
+      "weak": {
+        "contrast": 0.4787609244951724,
+        "macro_bits": 0.7404952541544286,
+        "reversals": 805,
+        "big_pairs": 4277,
+        "paintings": 297
+      },
+      "moderate": {
+        "contrast": 0.4786922899242192,
+        "macro_bits": 0.7406124615725928,
+        "reversals": 806,
+        "big_pairs": 4277,
+        "paintings": 297
+      },
+      "strong": {
+        "contrast": 0.47862744210521924,
+        "macro_bits": 0.7406558910694203,
+        "reversals": 809,
+        "big_pairs": 4277,
+        "paintings": 297
+      }
+    }
+  ],
+  "dev": {
+    "control": {
+      "contrast": 0.48053777496634326,
+      "macro_bits": 0.7462670699776862,
+      "reversals": 200,
+      "big_pairs": 1116,
+      "paintings": 82
+    },
+    "weak": {
+      "contrast": 0.48058306945965834,
+      "macro_bits": 0.7466739333029865,
+      "reversals": 197,
+      "big_pairs": 1116,
+      "paintings": 82
+    },
+    "retained": {
+      "contrast": 0.49787409363271656,
+      "macro_bits": 0.731671916625387,
+      "reversals": 184,
+      "big_pairs": 1116,
+      "paintings": 82
+    }
+  },
+  "selected_minus_control_dev_ci95": [
+    -0.0008477278319817245,
+    0.000948597149677889
+  ]
+}

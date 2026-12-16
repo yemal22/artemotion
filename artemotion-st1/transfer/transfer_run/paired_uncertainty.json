@@ -1,0 +1,10 @@
+{
+  "estimate": -0.0005851410756715358,
+  "95pct_cluster_ci": [
+    -0.004915714714765665,
+    0.003197755599367823
+  ],
+  "replicates": 1500,
+  "painting_clusters": 86,
+  "real_labels_fixed_by_language": true
+}
